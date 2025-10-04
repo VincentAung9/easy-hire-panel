@@ -1,0 +1,36 @@
+List<String> paymentMethods = [
+  "Visa",
+  "Mastercard",
+  "Visa",
+  "Mastercard",
+  "Visa",
+  "Mastercard",
+  "Visa",
+  "Mastercard",
+  "Visa",
+  "Mastercard",
+  "Visa",
+  "Mastercard",
+];
+
+List<String> paymentMethodLogos = [
+  "https://cdn-icons-png.flaticon.com/128/179/179457.png",
+  "https://cdn-icons-png.flaticon.com/128/14881/14881313.png",
+  "https://cdn-icons-png.flaticon.com/128/179/179457.png",
+  "https://cdn-icons-png.flaticon.com/128/14881/14881313.png",
+  "https://cdn-icons-png.flaticon.com/128/179/179457.png",
+  "https://cdn-icons-png.flaticon.com/128/14881/14881313.png",
+  "https://cdn-icons-png.flaticon.com/128/179/179457.png",
+  "https://cdn-icons-png.flaticon.com/128/14881/14881313.png",
+  "https://cdn-icons-png.flaticon.com/128/179/179457.png",
+  "https://cdn-icons-png.flaticon.com/128/14881/14881313.png",
+  /* "https://cdn-icons-png.flaticon.com/128/6556/6556741.png",
+  "https://cdn-icons-png.flaticon.com/128/5968/5968279.png",
+  "https://cdn-icons-png.flaticon.com/128/196/196565.png",
+  "https://cdn-icons-png.flaticon.com/128/1369/1369860.png",
+  "https://cdn-icons-png.flaticon.com/128/6124/6124998.png",
+  "https://cdn-icons-png.flaticon.com/128/1490/1490849.png",
+  "https://cdn-icons-png.flaticon.com/128/6418/6418336.png",
+  "https://cdn-icons-png.flaticon.com/128/38/38998.png",
+  "https://cdn-icons-png.flaticon.com/128/14082/14082959.png" */
+];
